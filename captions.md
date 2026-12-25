@@ -1,0 +1,145 @@
+# Titles and captions
+
+## 1. Pompeii
+
+File: `lost_in_time_ep1_pompeii.mp4`
+
+**Title**
+
+```
+He landed in Pompeii on the worst possible day 🌋
+```
+
+**Caption**
+
+```
+The fountain is dry. The birds are leaving. And that dog won't stop barking at the ground. Would you have noticed in time?
+
+#pompeii #history #scarystories #animation #shorts
+```
+
+## 2. Wild West
+
+File: `lost_in_time_ep2_wild_west.mp4`
+
+**Title**
+
+```
+Never sit in this chair 🃏
+```
+
+**Caption**
+
+```
+Everyone ran out of the saloon. So who's still dealing the cards?
+
+#wildwest #deadwood #ghoststory #scarystories #shorts
+```
+
+## 3. Edo Japan
+
+File: `lost_in_time_ep3_edo_japan.mp4`
+
+**Title**
+
+```
+Three girls owned this kimono. All three died. 🔥
+```
+
+**Caption**
+
+```
+They tried to burn it. Then it got up and walked away.
+
+#japan #cursed #japanesefolklore #scarystories #shorts
+```
+
+## 4. Ice Age
+
+File: `lost_in_time_ep4_ice_age.mp4`
+
+**Title**
+
+```
+Whatever you do, don't run ❄️
+```
+
+**Caption**
+
+```
+They only chase what runs. Could you stand still while one breathes on your face?
+
+#iceage #survival #prehistoric #scarystories #shorts
+```
+
+## 5. Vikings
+
+File: `lost_in_time_ep5_vikings.mp4`
+
+**Title**
+
+```
+He hid among the Vikings. Then one started counting. 🪓
+```
+
+**Caption**
+
+```
+The food is still warm, but the whole town is empty. Don't look up.
+
+#vikings #history #horrorstories #scarystories #shorts
+```
+
+## 6. Pirates
+
+File: `lost_in_time_ep6_pirates.mp4`
+
+**Title**
+
+```
+146 men on this ship. He counted 147. 🏴‍☠️
+```
+
+**Caption**
+
+```
+It's pouring with rain, and one of them is completely dry. Who's steering?
+
+#pirates #ghostship #seastories #scarystories #shorts
+```
+
+## 7. Four Knocks, Part 1
+
+File: `four_knocks_part_1.mp4`
+
+**Title**
+
+```
+Three knocks means it's safe. He just heard four. 🚪
+```
+
+**Caption**
+
+```
+Would you have opened the door? Part 2 coming soon.
+
+#scarystories #horrorstories #creepy #animation #shorts
+```
+
+## 8. Four Knocks, Part 2
+
+File: `four_knocks_part_2.mp4`
+
+**Title**
+
+```
+It can't count. So he gave it something to count. 🫘
+```
+
+**Caption**
+
+```
+Look at the shadows at the end. Who's the third one?
+
+#scarystories #horrorstories #creepy #animation #shorts
+```

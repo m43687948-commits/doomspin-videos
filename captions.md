@@ -143,3 +143,23 @@ Look at the shadows at the end. Who's the third one?
 
 #scarystories #horrorstories #creepy #animation #shorts
 ```
+
+# 30 Days to Glow Up
+
+## Glow Up, Day 1
+
+File: `glow_up_day_01.mp4`
+
+**Title**
+
+```
+She thinks he's a model. He has 30 days. 💀
+```
+
+**Caption**
+
+```
+Day 1 of 30. What should he fix first: A) his hair or B) his smell? Comment A or B 👇
+
+#glowup #firstdate #funny #animation #shorts
+```

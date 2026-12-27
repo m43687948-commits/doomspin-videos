@@ -163,3 +163,21 @@ Day 1 of 30. What should he fix first: A) his hair or B) his smell? Comment A or
 
 #glowup #firstdate #funny #animation #shorts
 ```
+
+## Glow Up, Day 2
+
+File: `glow_up_day_02.mp4`
+
+**Title**
+
+```
+He washed with cheese. Now four dogs are following him. 🧀
+```
+
+**Caption**
+
+```
+Day 2 of 30. You voted and it was a tie, so he fixed both. Now Jess wants a photo. What should he fix first: A) his eyebrow or B) his teeth? Comment A or B 👇
+
+#glowup #firstdate #funny #animation #shorts
+```

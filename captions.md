@@ -181,3 +181,7 @@ Day 2 of 30. You voted and it was a tie, so he fixed both. Now Jess wants a phot
 
 #glowup #firstdate #funny #animation #shorts
 ```
+
+## 30 Days to Glow Up, Day 3 (glow_up_day_03.mp4)
+**Title:** My cat is wearing my eyebrow. 🐱 Day 3 of 30
+**Caption:** 13 of you said fix BOTH. So he used tape. 🐱 Day 3 of 30. Now Jess has zoomed in on the photo... What should he fix first: A) his skin or B) his clothes? Only one this time 👇 Tag the friend who would absolutely do this. #glowup #firstdate #funny #cat #animation #shorts

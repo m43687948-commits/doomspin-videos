@@ -185,3 +185,7 @@ Day 2 of 30. You voted and it was a tie, so he fixed both. Now Jess wants a phot
 ## 30 Days to Glow Up, Day 3 (glow_up_day_03.mp4)
 **Title:** My cat is wearing my eyebrow. 🐱 Day 3 of 30
 **Caption:** 13 of you said fix BOTH. So he used tape. 🐱 Day 3 of 30. Now Jess has zoomed in on the photo... What should he fix first: A) his skin or B) his clothes? Only one this time 👇 Tag the friend who would absolutely do this. #glowup #firstdate #funny #cat #animation #shorts
+
+## 30 Days to Glow Up, Day 4 (glow_up_day_04.mp4)
+**Title:** He left a face mask on for 9 hours. 🗿 Day 4 of 30
+**Caption:** You picked skin. So he fell asleep in a mud mask. 🗿 Day 4 of 30. And now Jess wants to meet his "plumber". What should he fix first: A) his stubble or B) his posture? Not both. Please 👇 Tag the friend whose lies always get out of hand. #glowup #firstdate #funny #cat #animation #shorts

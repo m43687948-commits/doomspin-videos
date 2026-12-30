@@ -189,3 +189,7 @@ Day 2 of 30. You voted and it was a tie, so he fixed both. Now Jess wants a phot
 ## 30 Days to Glow Up, Day 4 (glow_up_day_04.mp4)
 **Title:** He left a face mask on for 9 hours. 🗿 Day 4 of 30
 **Caption:** You picked skin. So he fell asleep in a mud mask. 🗿 Day 4 of 30. And now Jess wants to meet his "plumber". What should he fix first: A) his stubble or B) his posture? Not both. Please 👇 Tag the friend whose lies always get out of hand. #glowup #firstdate #funny #cat #animation #shorts
+
+## glow_up_day_05.mp4
+Title: There's a cat on my head and she's at the door. 🐱 Day 5 of 30
+You voted for posture. So he tried a book. Then a plant. Then the cat. Day 5 of 30. And did Jess just say "Goodbye, Gus" to the cat... or to him? What should he fix first: A) his eyebrow or B) his stubble? Bro. Not both 👇 Tag the friend who can't choose. #glowup #firstdate #funny #cat #shorts

@@ -193,3 +193,7 @@ Day 2 of 30. You voted and it was a tie, so he fixed both. Now Jess wants a phot
 ## glow_up_day_05.mp4
 Title: There's a cat on my head and she's at the door. 🐱 Day 5 of 30
 You voted for posture. So he tried a book. Then a plant. Then the cat. Day 5 of 30. And did Jess just say "Goodbye, Gus" to the cat... or to him? What should he fix first: A) his eyebrow or B) his stubble? Bro. Not both 👇 Tag the friend who can't choose. #glowup #firstdate #funny #cat #shorts
+
+## glow_up_day_06.mp4
+Title: She sent me a photo. I wish I never zoomed in. 😨 Day 6 of 30
+You said fix the eyebrows, so he had to get one back from the cat. Day 6 of 30. Then Jess sent a photo, and there's something on her fridge... What should he fix next: A) his beard or B) his clothes? And how did she get THAT? 👇 Tag the friend who always zooms in. #glowup #firstdate #funny #cat #shorts

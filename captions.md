@@ -197,3 +197,7 @@ You voted for posture. So he tried a book. Then a plant. Then the cat. Day 5 of 
 ## glow_up_day_06.mp4
 Title: She sent me a photo. I wish I never zoomed in. 😨 Day 6 of 30
 You said fix the eyebrows, so he had to get one back from the cat. Day 6 of 30. Then Jess sent a photo, and there's something on her fridge... What should he fix next: A) his beard or B) his clothes? And how did she get THAT? 👇 Tag the friend who always zooms in. #glowup #firstdate #funny #cat #shorts
+
+## glow_up_day_07.mp4
+Title: My face is on a bus. I'm the "before". 🚌 Day 7 of 30
+You voted clothes. So did Jess. Day 7 of 30. She sent a box of them to the poor man on the flyer... who is him. And there's something in the pocket. What should he fix next: A) his beard or B) his muscles? And should he tell her what he found? 👇 Tag the friend this would happen to. #glowup #firstdate #funny #animation #shorts
